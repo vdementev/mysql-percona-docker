@@ -27,9 +27,12 @@ server: base-layer security updates and the supporting packages. It does not
 move the server version.
 
 The 8.4 series is Percona's LTS, supported upstream until 2032. This image
-follows the 8.4 LTS channel (`pdps-84-lts`) and will keep doing so; a move to a
-future LTS series would be a new set of version tags, announced in the release
-notes, never a silent change to `latest`.
+follows the 8.4 LTS channel (`pdps-84-lts`) and will keep doing so. The 9.7 LTS
+series is published as
+[`lotuswebagency/mysql-percona`](https://hub.docker.com/r/lotuswebagency/mysql-percona),
+built from source. A move of this image to a future LTS series would be a new
+set of version tags, announced in the release notes, never a silent change to
+`latest`.
 
 ## Upgrades
 
