@@ -5,8 +5,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  schedule:
-    - cron: "55 3 * * 1" # weekly rebuild: fresh base layers + package updates
 
 concurrency:
   group: ci-${{ github.ref }}
@@ -47,5 +45,5 @@ jobs:
     with:
       image: mysql-percona
       # Docker Hub caps this at 100 characters.
-      short-description: "Percona Server for MySQL 8.4 LTS on Debian slim, XtraBackup built in, auto TLS, no root."
+      short-description: "DEPRECATED: use lotuswebagency/mysql-percona. Percona Server 8.4 LTS on Debian, XtraBackup."
     secrets: inherit
